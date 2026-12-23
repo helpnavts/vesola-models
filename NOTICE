@@ -1,0 +1,9 @@
+Gemma is provided under and subject to the Gemma Terms of Use found at ai.google.dev/gemma/terms
+
+The model file in this repository's releases (google_gemma-3-1b-it-Q4_0.gguf) is Google's
+Gemma 3 1B instruction-tuned model, converted to the GGUF format and quantized to 4 bits
+(Q4_0) by the llama.cpp community (bartowski/google_gemma-3-1b-it-GGUF on Hugging Face).
+NAVTS has not changed the model weights.
+
+Use of this model is subject to the Gemma Prohibited Use Policy:
+ai.google.dev/gemma/prohibited_use_policy
